@@ -1,0 +1,119 @@
+/* =============================== */
+/* styles.css */
+/* =============================== */
+
+
+/* RESETEO */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Montserrat', sans-serif;
+background: #000;
+color: #fff;
+}
+
+
+/* HERO */
+.hero {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 80px;
+background: #000;
+}
+.hero h1 {
+font-size: 4rem;
+line-height: 1;
+text-transform: uppercase;
+}
+.hero p {
+margin-top: 10px;
+font-size: 1.2rem;
+}
+.hero-img {
+width: 280px;
+filter: grayscale(1);
+}
+.btn {
+display: inline-block;
+margin-top: 20px;
+padding: 12px 24px;
+color: #000;
+background: #E5B24A;
+text-decoration: none;
+font-weight: bold;
+border-radius: 4px;
+}
+
+
+/* EDITORIAL */
+.editorial {
+padding: 120px 60px;
+text-align: center;
+}
+.editorial h2 {
+font-size: 3rem;
+text-transform: uppercase;
+}
+.editorial .sub {
+margin-top: 20px;
+font-size: 1.3rem;
+color: #57C2FF;
+}
+
+
+/* CATÁLOGO */
+.catalogo {
+padding: 100px 60px;
+text-align: center;
+}
+.catalogo h2 {
+font-size: 2.5rem;
+margin-bottom: 50px;
+text-transform: uppercase;
+}
+.cards-container {
+display: flex;
+justify-content: center;
+gap: 40px;
+}
+.card {
+background: #111;
+padding: 20px;
+border-radius: 8px;
+width: 250px;
+transition: transform .3s;
+}
+.card img {
+width: 100%;
+border-radius: 5px;
+filter: grayscale(1);
+}
+.card:hover {
+transform: translateY(-10px);
+}
+.card h3 {
+margin-top: 15px;
+font-size: 1.4rem;
+}
+
+
+/* CTA FINAL */
+.cta {
+padding: 120px 60px;
+background: #111;
+text-align: center;
+}
+.cta h2 {
+font-size: 2.6rem;
+margin-bottom: 30px;
+text-transform: uppercase;
+}
